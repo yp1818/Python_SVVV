@@ -1,0 +1,8 @@
+approach for solving patterns
+
+left side start - 1.) i denotes row number 
+2.) j indicates total no of items for ith row
+
+right side start - k handle no of spaces
+
+both side start  - 
